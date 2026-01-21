@@ -1,0 +1,21 @@
+file                                       eval_n  bleu       meteor     f_measure  precision  recall     edit_dist 
+------------------------------------------ ------- ---------- ---------- ---------- ---------- ---------- ----------
+infer_result_cn_box_ocr.json               196     0.059766   0.208816   0.176941   0.139405   0.654201   0.916831  
+infer_result_cn_line_ocr.json              200     0.017508   0.113440   0.082738   0.053015   0.490882   0.966007  
+infer_result_cn_onbox_ocr.json             278     0.685590   0.839254   0.802365   0.759304   0.917091   0.250949  
+infer_result_cn_page_ocr.json              100     0.635911   0.822585   0.918819   0.937307   0.906708   0.155935  
+infer_result_en_box_ocr.json               222     0.022599   0.081178   0.074851   0.091137   0.200086   0.934654  
+infer_result_en_box_summary.json           151     0.017671   0.184170   0.217309   0.212817   0.284112   0.743032  
+infer_result_en_box_translation.json       151     0.000229   0.008358   0.016836   0.018399   0.029226   0.989757  
+infer_result_en_line_ocr.json              212     0.007421   0.113029   0.108968   0.082992   0.208316   0.821404  
+infer_result_en_onbox_ocr.json             327     0.724966   0.843551   0.823935   0.807798   0.886209   0.207829  
+infer_result_en_page_indoc_caption.json    112     0.000000   0.058324   0.066295   0.058930   0.101152   0.815302  
+infer_result_en_page_ocr.json              112     0.923640   0.951846   0.952302   0.965163   0.942750   0.053324  
+
+[均值统计] (对每个文件一票等权平均，不按样本数加权)
+bleu: 0.281391
+meteor: 0.384050
+f_measure: 0.385578
+precision: 0.375115
+recall: 0.510976
+edit_dist: 0.623184
